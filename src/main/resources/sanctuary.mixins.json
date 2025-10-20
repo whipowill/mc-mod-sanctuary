@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.whipowill.sanctuary.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "sanctuary-refmap.json",
+  "mixins": [
+    "LivingEntityMixin",
+    "MobEntityMixin",
+    "ServerPlayerEntityMixin"
+  ],
+  "client": [
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

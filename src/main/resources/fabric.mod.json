@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "id": "sanctuary",
+  "version": "${version}",
+
+  "name": "Sanctuary",
+  "description": "A mod that randomly imbues mobs with special powers that make them more difficult and rewarding to defeat.",
+  "authors": [
+    "whipowill", "CyborgPigeon", "AtomicStryker"
+  ],
+  "contact": {
+    "sources": "https://github.com/whipowill/mc-mod-sanctuary"
+  },
+
+  "license": "CC0-1.0",
+  "icon": "assets/sanctuary/icon.png",
+
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.whipowill.sanctuary.SanctuaryMod"
+    ],
+    "cardinal-components-entity": [
+      "com.whipowill.sanctuary.register.SanctuaryComponents"
+    ],
+    "modmenu": [
+      "com.whipowill.sanctuary.config.SanctuaryModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "sanctuary.mixins.json"
+  ],
+
+  "depends": {
+    "fabricloader": ">=0.11.3",
+    "fabric": "*",
+    "minecraft": "1.18.*",
+    "java": ">=17"
+  },
+  "suggests": {
+    "another-mod": "*"
+  },
+  "custom": {
+    "cardinal-components": [
+      "sanctuary:sanctuary_modifiers"
+    ]
+  }
+}

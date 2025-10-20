@@ -1,0 +1,229 @@
+{
+  "pools": [
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 2.0,
+        "max": 4.0
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "name": "minecraft:enchanted_book",
+          "functions": [
+            {
+              "function": "enchant_randomly",
+              "enchantments": [
+                "sharpness",
+                "smite",
+                "bane_of_arthropods",
+                "fire_aspect",
+                "knockback",
+                "sweeping",
+                "efficiency",
+                "silk_touch",
+                "unbreaking",
+                "fortune",
+                "mending",
+                "protection",
+                "fire_protection",
+                "blast_protection",
+                "projectile_protection",
+                "thorns",
+                "depth_strider",
+                "feather_falling",
+                "frost_walker",
+                "respiration",
+                "aqua_affinity",
+                "looting",
+                "loyalty",
+                "impaling",
+                "riptide",
+                "channeling",
+                "multishot",
+                "piercing",
+                "quick_charge",
+                "power",
+                "punch",
+                "flame",
+                "infinity"
+              ]
+            }
+          ]
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 30,
+          "functions": [
+            {
+              "function": "enchant_randomly",
+              "enchantments": [
+                "sharpness",
+                "smite",
+                "bane_of_arthropods",
+                "fire_aspect",
+                "knockback",
+                "sweeping",
+                "looting",
+                "mending",
+                "unbreaking"
+              ]
+            }
+          ],
+          "name": "minecraft:diamond_sword"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "enchant_randomly",
+              "enchantments": [
+                "protection",
+                "fire_protection",
+                "blast_protection",
+                "projectile_protection",
+                "thorns",
+                "mending",
+                "unbreaking"
+              ]
+            }
+          ],
+          "name": "minecraft:diamond_chestplate"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "enchant_randomly",
+              "enchantments": [
+                "protection",
+                "fire_protection",
+                "blast_protection",
+                "projectile_protection",
+                "thorns",
+                "mending",
+                "unbreaking"
+              ]
+            }
+          ],
+          "name": "minecraft:diamond_leggings"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "enchant_randomly",
+              "enchantments": [
+                "protection",
+                "fire_protection",
+                "blast_protection",
+                "projectile_protection",
+                "thorns",
+                "mending",
+                "unbreaking",
+                "respiration",
+                "aqua_affinity"
+              ]
+            }
+          ],
+          "name": "minecraft:diamond_helmet"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 20,
+          "functions": [
+            {
+              "function": "enchant_randomly",
+              "enchantments": [
+                "protection",
+                "fire_protection",
+                "blast_protection",
+                "projectile_protection",
+                "thorns",
+                "mending",
+                "unbreaking",
+                "feather_falling",
+                "depth_strider",
+                "frost_walker"
+              ]
+            }
+          ],
+          "name": "minecraft:diamond_boots"
+        }
+      ]
+    },
+    {
+      "rolls": {
+        "type": "minecraft:uniform",
+        "min": 1.0,
+        "max": 3.0
+      },
+      "bonus_rolls": 0.0,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "weight": 90,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 5.0
+              },
+              "add": false
+            }
+          ],
+          "name": "minecraft:iron_ingot"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 10,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 5.0
+              },
+              "add": false
+            }
+          ],
+          "name": "minecraft:gold_ingot"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 40,
+          "functions": [
+            {
+              "function": "minecraft:set_count",
+              "count": {
+                "type": "minecraft:uniform",
+                "min": 1.0,
+                "max": 5.0
+              },
+              "add": false
+            }
+          ],
+          "name": "minecraft:emerald"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "minecraft:diamond"
+        },
+        {
+          "type": "minecraft:item",
+          "weight": 5,
+          "name": "minecraft:experience_bottle"
+        }
+      ]
+    }
+  ]
+}
